@@ -1,0 +1,20 @@
+EMS providers are healthcare providers. EMS agencies that transport and bill for their services are [Covered Entities](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160/subpart-A/section-160.103#p-160.103(Covered%20entity)) per the [Healthcare Insurance Portability and Accountability Act of 1996 (HIPAA)](https://www.govinfo.gov/content/pkg/PLAW-104publ191/html/PLAW-104publ191.htm). They have [National Provider Identifiers (NPIs)](https://npiregistry.cms.hhs.gov/). Their software vendors are [Business Associates](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160/subpart-A/section-160.103#p-160.103(Business%20associate:)).
+
+- [ ] Open issue: Describe the regulatory status of EMS agencies that do not transport and do not bill for their services.
+
+EMS providers and hospitals are permitted to share [protected healthcare information (PHI)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160/subpart-A/section-160.103#p-160.103(Protected%20health%20information)) with each other to carry out [treatment, payment, or health care operations](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.506). Examples include:
+
+* **Treatment:** An EMS provider receives patient medical history information to inform the care decisions it makes for its patient. A hospital provider receives a patient care report from an EMS provider to inform the case decisions it makes for the patient delivered to the hospital by EMS.
+* **Payment:** An EMS provider receives patient insurance information from another healthcare provider so it can bill for its services.
+* **Operations:** An EMS provider receives information about the outcome of a patient it treated and transported to a hospital so it can conduct quality improvement activities.
+
+EMS providers that bill for their services provide a [notice of privacy practices for protected health information](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.520) to their patients. However, HIPAA does not require patient consent to share PHI for [treatment, payment, or healthcare operations](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.506). HIPAA also permits sharing data without requiring patient consent for [public health, health oversight, research, and other purposes](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.512).
+
+- [ ] To-do: Describe the 21st Century Cures Act and information blocking
+
+Resources:
+
+* [HIPAA Home](https://www.hhs.gov/hipaa), at the U.S. Department of Health & Human Services
+* [An Imaginary Barrier: How HIPAA Promotes Bidirectional Patient Data Exchange With Emergency Medical Services](https://www.pwwemslaw.com/sites/default/files/private_files/White%20Paper%20for%20University%20of%20Utah%20%28002%29.pdf), by Page, Wolfberg & Wirth (PWW)
+* [NEMSMA Position Statement and White Paper: Process and Outcomes Data
+Sharing Between EMS and Receiving Hospitals](https://doi.org/10.1080/10903127.2020.1792017), in _Prehospital Emergency Care_
