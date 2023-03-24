@@ -1,5 +1,3 @@
-# EMS Interoperability
-
 The [NEMSIS TAC](https://nemsis.org/) and [IHE USA](https://www.iheusa.org/) have partnered to improve data interoperability between emergency medical services (EMS) and the rest of healthcare.
 
 Historically, EMS has been left out of national healthcare data interoperability efforts. EMS providers rarely have real-time electronic access to the medical history of their patients, EMS patient care reports (PCRs) are rarely available within the electronic health records (EHRs) of the hospitals to which EMS transports patients, and EMS rarely receives electronic notification of the hospital outcomes of their patients.
