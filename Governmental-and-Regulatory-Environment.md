@@ -10,7 +10,13 @@ EMS providers and hospitals are permitted to share [protected healthcare informa
 
 EMS providers that bill for their services provide a [notice of privacy practices for protected health information](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.520) to their patients. However, HIPAA does not require patient consent to share PHI for [treatment, payment, or healthcare operations](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.506). HIPAA also permits sharing data without requiring patient consent for [public health, health oversight, research, and other purposes](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.512).
 
-- [ ] To-do: Describe the 21st Century Cures Act and information blocking
+The [21st Century Cures Act](https://www.govinfo.gov/content/pkg/PLAW-114publ255/html/PLAW-114publ255.htm) prohibits "information blocking," which is defined as practices that are "likely to interfere with, prevent, or materially discourage access, exchange, or use of electronic health information." Information blocking includes:
+
+* "Practices that restrict authorized access, exchange, or use under applicable State or Federal law of such information for treatment and other permitted purposes under such applicable law, including transitions between certified health information technologies"
+* "Implementing health information technology in nonstandard ways that are likely to substantially increase the complexity or burden of accessing, exchanging, or using electronic health information"
+* "Implementing health information technology in ways that are likely to restrict the access, exchange, or use of electronic health information with respect to exporting complete information sets or in transitioning between health information technology systems; or lead to fraud, waste, or abuse, or impede innovations and advancements in health information access, exchange, and use, including care delivery enabled by health information technology."
+
+If an EMS provider requests electronic health information about its patient via a health information network, and holders of the information do not provide it, the EMS provider may claim that information blocking has occurred.
 
 Resources:
 
@@ -18,3 +24,4 @@ Resources:
 * [An Imaginary Barrier: How HIPAA Promotes Bidirectional Patient Data Exchange With Emergency Medical Services](https://www.pwwemslaw.com/sites/default/files/private_files/White%20Paper%20for%20University%20of%20Utah%20%28002%29.pdf), by Page, Wolfberg & Wirth (PWW)
 * [NEMSMA Position Statement and White Paper: Process and Outcomes Data
 Sharing Between EMS and Receiving Hospitals](https://doi.org/10.1080/10903127.2020.1792017), in _Prehospital Emergency Care_
+* [Information Blocking](https://www.healthit.gov/topic/information-blocking), at the Office of the National Coordinator for Health Information Technology (ONC)
