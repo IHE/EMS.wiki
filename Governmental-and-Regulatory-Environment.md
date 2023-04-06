@@ -4,7 +4,7 @@ EMS providers are healthcare providers. EMS agencies that transport and bill for
 
 EMS providers and hospitals are permitted to share [protected healthcare information (PHI)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160/subpart-A/section-160.103#p-160.103(Protected%20health%20information)) with each other to carry out [treatment, payment, or health care operations](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.506). Examples include:
 
-* **Treatment:** An EMS provider receives patient medical history information to inform the care decisions it makes for its patient. A hospital provider receives a patient care report from an EMS provider to inform the case decisions it makes for the patient delivered to the hospital by EMS.
+* **Treatment:** An EMS provider receives patient medical history information to inform the care decisions it makes for its patient. A hospital provider receives a patient care report from an EMS provider to inform the care decisions it makes for the patient delivered to the hospital by EMS.
 * **Payment:** An EMS provider receives patient insurance information from another healthcare provider so it can bill for its services.
 * **Operations:** An EMS provider receives information about the outcome of a patient it treated and transported to a hospital so it can conduct quality improvement activities.
 
