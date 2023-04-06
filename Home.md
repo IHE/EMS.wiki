@@ -11,7 +11,7 @@ The aims of the EMS interoperability project are to foster the development of so
 The NEMSIS XML data standard has been highly successful within the EMS industry at standardizing the structure, content, and transport method for EMS PCRs. The NEMSIS standard has been designed with existing healthcare data standards in mind, including [HL7](https://hl7.org/), ICD-10, [LOINC](https://loinc.org/), [RxNorm](https://www.nlm.nih.gov/research/umls/rxnorm), and [SNOMED-CT](https://www.snomed.org/). However, more work is needed to fully integrate [NEMSIS-compliant software systems](https://nemsis.org/technical-resources/version-3/v3-compliant-software-and-compliance-testing-status/) with the systems used throughout the rest of healthcare.
 
 This repository and wiki are a work in progress intended to document our findings and recommendations for EMS interoperability. Topics include:
-* [Governmental and regulatory environment](../Governmental-and-Regulatory-Environment)
+* [Governmental and regulatory environment](Governmental-and-Regulatory-Environment)
 * Data exchange partners and networks
 * Data content standards
 * Data transport standards (APIs)
