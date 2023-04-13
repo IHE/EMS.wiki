@@ -12,7 +12,7 @@ The NEMSIS XML data standard has been highly successful within the EMS industry 
 
 This repository and wiki are a work in progress intended to document our findings and recommendations for EMS interoperability. Topics include:
 * [Governmental and regulatory environment](Governmental-and-Regulatory-Environment)
-* Data exchange partners and networks
+* [Data exchange partners and networks](Data-Exchange-Partners-and-Networks)
 * Data content standards
 * Data transport standards (APIs)
 * Implementation guides and profiles
