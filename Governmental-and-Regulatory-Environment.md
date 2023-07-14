@@ -18,6 +18,8 @@ The [21st Century Cures Act](https://www.govinfo.gov/content/pkg/PLAW-114publ255
 
 If an EMS provider requests electronic health information about its patient via a health information network, and holders of the information do not provide it, the EMS provider may claim that information blocking has occurred.
 
+Health information technology vendors cannot charge unreasonable or discriminatory fees for implementing health information exchange ([45 CFR § 171.302](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-D/part-171/subpart-C/section-171.302)).
+
 Resources:
 
 * [HIPAA Home](https://www.hhs.gov/hipaa), at the U.S. Department of Health & Human Services
