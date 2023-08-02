@@ -2,7 +2,7 @@ The [NEMSIS TAC](https://nemsis.org/) and [IHE USA](https://www.iheusa.org/) hav
 
 Historically, EMS has been left out of national healthcare data interoperability efforts. EMS providers rarely have real-time electronic access to the medical history of their patients, EMS patient care reports (PCRs) are rarely available within the electronic health records (EHRs) of the hospitals to which EMS transports patients, and EMS rarely receives electronic notification of the hospital outcomes of their patients.
 
-The aims of the EMS interoperability project are to foster the development of software infrastructure to to achieve widespread:
+The aims of the EMS interoperability project are to foster the development of software infrastructure to achieve widespread:
 * Ability for EMS providers to access patient medical history information during a 911 call.
 * Electronic transfer of EMS PCRs into hospital EHRs.
 * Ability for EMS providers to retrieve hospital outcomes for their patients.
