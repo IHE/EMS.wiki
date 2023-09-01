@@ -64,3 +64,6 @@ Most medical devices used by EMS have built-in capabilities to transmit the data
 # Hospital Discharge Summary to EMS
 
 - [ ] To be written
+
+Resources:
+* [_IHE Profiles for Health Information Exchange_](https://www.iheusa.org/ebook), by IHE USA
