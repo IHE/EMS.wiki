@@ -63,7 +63,23 @@ Most medical devices used by EMS have built-in capabilities to transmit the data
 
 # Hospital Discharge Summary to EMS
 
-- [ ] To be written
+Unlike EMS encounters, hospital encounters can vary in length from an hour to several weeks or more. As a result, a hospital's record of a patient encounter changes and gradually becomes more complete over time. During that time, the hospital may generate a variety of messages and documents pertaining to different aspects of the patient's care.
+
+## HL7 Consolidated Clinical Document Architecture (C-CDA) documents
+
+[HL7 Consolidated Clinical Document Architecture (C-CDA)](http://www.hl7.org/implement/standards/product_brief.cfm?product_id=492) is an agreed-upon set of twelve CDA document types that are widely supported. [Continuity of Care Document (CCD)](https://www.hl7.org/ccdasearch/templates/2.16.840.1.113883.10.20.22.1.2.html) [(implementation guide)] is the type most commonly used to summarize a patient's hospital encounter. It is the standard most commonly supported via national networks. Implementers should focus on the use of HL7 C-CDA CCD via national networks, rather than the use of HL7 version 2 messages (described below), which are usually only available via point-to-point connections with individual hospital medical record systems.
+* Status: Active
+* Latest Release: 2.1, September 2022
+* HL7 versions supported: v3 (though content could be transported via a FHIR transaction; see [CDA on FHIR](https://build.fhir.org/cda-intro.html))
+* Hospital support: Widespread via national networks
+
+## HL7 Version 2 Messages
+
+Hospitals commonly generate many [HL7 version 2](https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185) messages during a patient encounter. Admit, Discharge, and Transfer (ADT) messages that are relevant to EMS to understand a patient's hospital outcome include A01 Admit, A02 Transfer, A03 Discharge, A04 Registration, A05 Pre-admission, A06 Outpatient to Inpatient Status Change, and A08 Information Update. The patient's primary diagnosis is usually contained in an A03 Discharge message or an A08 Information Update message.
+* Status: Active
+* Latest Release: 2.9, December 2019
+* HL7 versions supported: v2
+* Hospital support: Widespread via point-to-point connections
 
 Resources:
 * [_IHE Profiles for Health Information Exchange_](https://www.iheusa.org/ebook), by IHE USA
