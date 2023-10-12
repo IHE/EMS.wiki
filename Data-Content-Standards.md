@@ -6,7 +6,38 @@ The following data content standards and profiles may be used for each step of t
 
 # Patient Medical History to EMS
 
-- [ ] To be written
+EMS may query for and receive patient medical history information in the following types of documents.
+
+## HL7 Consolidated Clinical Document Architecture (C-CDA) Documents
+
+[HL7 Consolidated Clinical Document Architecture (C-CDA)](http://www.hl7.org/implement/standards/product_brief.cfm?product_id=492) is an agreed-upon set of twelve CDA document types that are widely supported. [Continuity of Care Document (CCD)](https://www.hl7.org/ccdasearch/templates/2.16.840.1.113883.10.20.22.1.2.html) [(implementation guide)](https://www.hl7.org/implement/standards/product_brief.cfm?product_id=6) is the type most commonly used to summarize a patient's medical history. It is the standard most commonly supported via national networks. Other C-CDA document types that may also be relevant to EMS to understand a patient's medical history include Discharge Summary and Progress Note.
+
+When querying a national network, many CCDs will usually be available for a patient: one from each provider organization that has seen the patient (and even multiple documents from a provider that uses multiple EMR systems, such as separate emergency department and inpatient systems). Some state or local health information exchanges may offer a single document that represents a combination of information from multiple providers. Some qualified health information networks (QHINs) under the Trusted Exchange Framework and Common Agreement (TEFCA) may also provide a combined CCD in the future.
+
+All C-CDA documents from ONC-certified health IT systems should be at CDA Level 3; that is, they should contain structured data that can be parsed to present only the relevant information to an EMS provider. Ambulatory care providers are less likely to use ONC-certified systems and may produce C-CDA documents at Level 1 (structured header, unstructured content) or Level 2 (structured header, unstructured content within structured sections). Some CCDs may be very large for patients with extensive medical history.
+
+* Status: Active
+* Latest Release: 2.1, September 2022
+* HL7 versions supported: v3 (though content could be transported via a FHIR transaction; see [CDA on FHIR](https://build.fhir.org/cda-intro.html))
+* Hospital support: Widespread via national networks and state/regional health information exchanges
+
+## IHE Exchange of Personal Health Record Content Integration Profile (XPHR)
+
+Documents exchanged using the [IHE Exchange of Personal Health Record Content Integration Profile (XPHR)](https://www.ihe.net/uploadedFiles/Documents/PCC/IHE_PCC_TF_Vol1.pdf#nameddest=4_Exchange_of_Personal_Health_R) have content that adheres to the [IHE Personal Health Record (PHR) Extract specification](https://www.ihe.net/uploadedFiles/Documents/PCC/IHE_PCC_TF_Vol2.pdf) (see §6.3.1.5), which is an IHE Medical Summary document, which is an HL7 Clinical Document Architecture (CDA) document (though not necessarily one of the document types in Consolidated CDA, or C-CDA). Documents may comply with the older [Health Information Technology Standards Panel (HITSP) C32: HITSP Summary Documents Using HL7 CCD](https://cda-validation.nist.gov/cda-validation/downloads.html) standard, the precursor to HL7 Consolidated Clinical Document Architecture (C-CDA) Continuity of Care Document (CCD).
+
+* Status: Active
+* Latest Release: 11, November 2016
+* HL7 versions supported: v3
+* Hospital support: Widespread via national networks and state/regional health information exchanges
+
+## Future Developments: International Patient Summary (IPS)
+
+"An [International Patient Summary (IPS)](https://hl7.org/fhir/uv/ips/) document is an electronic health record extract containing essential healthcare information about a subject of care." It contains a patient's medications, allergies, and problems, as well as additional optional medical history information. The standard is under development and is seeing adoption internationally. It may be adopted in the future in the US.
+
+* Status: Draft/trial use
+* Latest Release: 1.1.0, November 2022
+* HL7 versions supported: FHIR R4
+* Hospital support: Not yet in widespread use in the US
 
 # EMS Patient Care Report to Hospital
 
