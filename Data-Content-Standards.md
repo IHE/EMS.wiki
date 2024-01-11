@@ -1,9 +1,5 @@
 The following data content standards and profiles may be used for each step of the EMS interoperability workflow.
 
-# Patient Lookup
-
-- [ ] To be written
-
 # Patient Medical History to EMS
 
 EMS may query for and receive patient medical history information in the following types of documents.
