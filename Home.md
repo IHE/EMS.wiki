@@ -15,8 +15,8 @@ This repository and wiki are a work in progress intended to document our finding
 * [Data exchange partners and networks](Data-Exchange-Partners-and-Networks)
 * [Interoperability workflow](Interoperability-Workflow)
 * [Data content standards](Data-Content-Standards)
-* Data transport standards (APIs)
+* [Data transport standards (APIs)](Data-Transport-Standards-(APIs))
 * Data elements to be shared and parsed
-* Patient identification and record matching in the EMS environment
+* [Patient identification and record matching in the EMS environment](Patient-Identification)
 
 Please join the [EMS Task Force Google Group](https://groups.google.com/g/ems-task-force) to follow and contribute to the project.
