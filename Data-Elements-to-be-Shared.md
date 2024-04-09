@@ -63,5 +63,6 @@ Information in this list may come from any location in the hospital (ED or other
 * Discharge Instructions
 * Prescribed Medications
 * Referrals Made to Other Providers
-* Risk Scores
-  * For example, diabetes risk score
+* Risk Scores; for example:
+  * Cerebral Performance Category (CPC) score after cardiac arrest
+  * Diabetes risk score
