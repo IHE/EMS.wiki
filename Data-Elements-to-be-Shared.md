@@ -1,12 +1,41 @@
 The following information is clinically or operationally important to be shared in each step of the EMS interoperability workflow.
 
-# Patient Medical History to EMS
-
-- [ ] To be written
-
 # Patient Lookup
 
-- [ ] To be written
+EMS needs to have a certain amount of information already on hand in order to successfully query a health information network, including patient name, data of birth, and identifiers such as a driver license number. Once a patient lookup has been successful, the following patient demographic information is helpful to EMS:
+
+* Full legal name, including suffix
+* Last known address of residence
+* Preferred language
+* Current healthcare providers
+
+# Patient Medical History to EMS
+
+Certain information needed by EMS is critical, because it immediately impacts patient care. Other information is considered important but should not be prioritized above the critical information.
+
+## Critical
+
+* Advance healthcare directives, portable medical orders, do-not-resuscitate orders, physician orders for life-sustaining treatment, psychiatric/mental/behavioral health directives
+* Medical history: Active health problems for which the patient is currently receiving medical care
+* Medication allergies
+* Current medications (dispensed medications, if available; otherwise, prescribed medications)
+
+## Important
+
+* Allergies (food, environmental)
+* Recent vitals (blood pressure, heart rate, respiratory rate, pulse oximetry, temperature)
+* Recent ECGs (if cardiac issue)
+* Recent healthcare encounters (date, location)
+* Recent diagnostic tests (labs, images)
+* Pertinent surgical history (procedures)
+* Barriers to care
+* Blood type
+
+"Recent" may be interpreted differently depending on the situation for which the patient is being seen by EMS. For cardiac problems, recent ECGs may include the two or three most recent ECG images and interpretations along with the most recent baseline ECG for the patient.
+
+"Pertinent" refers to information that may have relevance to emergency care by EMS. Many procedures in a patient's surgical history may be irrelevant to emergency care because they do not relate to an ongoing medical condition that would likely result in the need for emergency care, nor would they impact the course of care by EMS.
+
+Interoperable systems should be designed to show EMS clinicians the most critical and important information that will impact immediate care without overwhelming them with irrelevant or unactionable information.
 
 # EMS Patient Care Report to Hospital
 
