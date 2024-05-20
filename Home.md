@@ -14,9 +14,10 @@ This repository and wiki are a work in progress intended to document our finding
 * [Governmental and regulatory environment](Governmental-and-Regulatory-Environment)
 * [Data exchange partners and networks](Data-Exchange-Partners-and-Networks)
 * [Interoperability workflow](Interoperability-Workflow)
-* [Data content standards](Data-Content-Standards)
-* [Data transport standards (APIs)](Data-Transport-Standards-(APIs))
-* [Data elements to be shared](Data-Elements-to-be-Shared)
 * [Patient identification and record matching in the EMS environment](Patient-Identification)
+* [Data transport standards (APIs)](Data-Transport-Standards-(APIs))
+* [Data content standards](Data-Content-Standards)
+* [Data elements to be shared](Data-Elements-to-be-Shared)
+* [Incorporating hospital outcomes into NEMSIS documents](Incorporating-Hospital-Outcomes-into-NEMSIS-Documents)
 
 Please join the [EMS Task Force Google Group](https://groups.google.com/g/ems-task-force) to follow and contribute to the project.
