@@ -2,13 +2,17 @@ EMS providers are healthcare providers. EMS agencies that transport and bill for
 
 - [ ] Open issue: Describe the regulatory status of EMS agencies that do not transport and do not bill for their services.
 
+# Permitted Exchange Purposes
+
 EMS providers and hospitals are permitted to share [protected healthcare information (PHI)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160/subpart-A/section-160.103#p-160.103(Protected%20health%20information)) with each other to carry out [treatment, payment, or health care operations](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.506). Examples include:
 
 * **Treatment:** An EMS provider receives patient medical history information to inform the care decisions it makes for its patient. A hospital provider receives a patient care report from an EMS provider to inform the care decisions it makes for the patient delivered to the hospital by EMS.
 * **Payment:** An EMS provider receives patient insurance information from another healthcare provider so it can bill for its services.
-* **Operations:** An EMS provider receives information about the outcome of a patient it treated and transported to a hospital so it can conduct quality improvement activities.
+* **Health Care Operations:** An EMS provider receives information about the outcome of a patient it treated and transported to a hospital so it can conduct quality improvement activities.
 
 EMS providers that bill for their services provide a [notice of privacy practices for protected health information](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.520) to their patients. However, HIPAA does not require patient consent to share PHI for [treatment, payment, or healthcare operations](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.506). HIPAA also permits sharing data without requiring patient consent for [public health, health oversight, research, and other purposes](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.512).
+
+# Information Blocking
 
 The [21st Century Cures Act](https://www.govinfo.gov/content/pkg/PLAW-114publ255/html/PLAW-114publ255.htm) prohibits "information blocking," which is defined as practices that are "likely to interfere with, prevent, or materially discourage access, exchange, or use of electronic health information." Information blocking includes:
 
@@ -18,9 +22,21 @@ The [21st Century Cures Act](https://www.govinfo.gov/content/pkg/PLAW-114publ255
 
 If an EMS provider requests electronic health information about its patient via a health information network, and holders of the information do not provide it, the EMS provider may claim that information blocking has occurred.
 
-Health information technology vendors cannot charge unreasonable or discriminatory fees for implementing health information exchange ([45 CFR § 171.302](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-D/part-171/subpart-C/section-171.302)).
+Health information technology vendors cannot charge unreasonable or discriminatory fees for implementing health information exchange ([45 CFR 171.302](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-D/part-171/subpart-C/section-171.302)).
 
-Resources:
+# Substance User Disorder Information
+
+Federal regulation [42 CFR Part 2](https://www.ecfr.gov/current/title-42/part-2) restricts the disclosure of patient records _by federally-assisted substance use disorder diagnosis, treatment, or referral programs_ without patient consent. The regulation is "intended to ensure that a patient receiving treatment for a substance use disorder in a part 2 program is not made more vulnerable by reason of the availability of their record than an individual with a substance use disorder who does not seek treatment" ([42 CFR 2.2(b)(2)](https://www.ecfr.gov/current/title-42/part-2#p-2.2(b)(2))). The regulation is primarily intended to restrict disclosures that would expose a patient seeking help for substance use disorder to criminal or civil liability, but it also restricts disclosures for treatment, payment, and health care operations without patient consent.
+
+The regulation includes an exception that allows such programs to disclose records for "medical emergencies" without patient consent if consent cannot be obtained and they notify the patient of the disclosure immediately afterward ([42 CFR 2.51](https://www.ecfr.gov/current/title-42/section-2.51)).
+
+The overall effect of the regulation on EMS interoperability is that,
+
+* A federally-assisted substance use disorder diagnosis, treatment, or referral program may disclose patient records to EMS during a medical emergency for the purpose of EMS treatment without patient consent.
+* EMS cannot obtain patient outcomes from a federally-assisted substance use disorder diagnosis, treatment, or referral program to which it transferred a patient unless the program has obtained the patient's consent.
+* The regulation does not affect the disclosure of substance use disorder information about a patient by healthcare providers that are not federally-assisted substance use disorder diagnosis, treatment, or referral programs.
+
+# Resources
 
 * [HIPAA Home](https://www.hhs.gov/hipaa), at the U.S. Department of Health & Human Services
 * [An Imaginary Barrier: How HIPAA Promotes Bidirectional Patient Data Exchange With Emergency Medical Services](https://www.pwwemslaw.com/sites/default/files/private_files/White%20Paper%20for%20University%20of%20Utah%20%28002%29.pdf), by Page, Wolfberg & Wirth (PWW)
