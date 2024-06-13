@@ -12,14 +12,17 @@ In previous versions of NEMSIS, the national EMS database sometimes incorrectly 
 
 # When to Trigger Resubmission
 
-Hospital data feeds are "chatty"—that is, hospitals typically generate multiple messages during a patient encounter as the patient's status changes. Even after the patient is discharged, the hospital may continue to generate more messages as it finalizes its documentation of the encounter. To trigger a resubmission of NEMSIS data every time the hospital sends an update is inefficient. Also, if a patient's hospital stay is long, the hospital may stop sharing updates after a few days. The following guidance is recommended for handling these situations:
+Hospital data feeds are "chatty"—that is, hospitals typically generate multiple messages during a patient encounter as the patient's status changes. Even after the patient is discharged, the hospital may continue to generate more messages as it finalizes its documentation of the encounter. Updates necessary for billing may occur up to three weeks after patient discharge. Data may continue to change for one to three months after discharge if the patient is entered into a specialty care system registry. To trigger a resubmission of NEMSIS data every time the hospital sends an update is inefficient. Also, if a patient's hospital stay is long, the hospital may stop sharing updates after a few days. The following guidance is recommended for handling these situations:
 
 * The ePCR system should process data received from the hospital as it receives it. Once the ePCR system has received hospital data that includes a hospital discharge disposition, the ePCR system should resubmit the PCR with the outcome data included.
-* If the ePCR system has received hospital outcome data, but two weeks have passed and it still hasn't received hospital data that includes a hospital discharge disposition, the ePCR system should resubmit the PCR with the outcome data that it has received. If the ePCR system later receives hospital data that includes a discharge disposition, it can resubmit the PCR again at that time.
+* If the ePCR system has received hospital outcome data, but one month has passed and it still hasn't received hospital data that includes a hospital discharge disposition, the ePCR system should resubmit the PCR with the outcome data that it has received. If the ePCR system later receives hospital data that includes a discharge disposition, it can resubmit the PCR again at that time.
 
-# Parsing Code Sets
+# Parsing Code Systems
 
-The NEMSIS eOutcome section requires data to be in certain formats. For example, ED and hospital discharge dispositions must match one of the two-digit codes specified by the NEMSIS standard. Hospital diagnoses must be coded using the ICD-10-CM code set. Hospital procedures must be coded using the ICD-10-PCS code set. If the hospital provides codes that do not meet the NEMSIS requirements, and the hospital data does not include code translations, the receiving ePCR system may implement code set mappings. If the ePCR system does not implement code mappings, it should at least process the codes that do meet the NEMSIS requirements and include them in resubmissions.
+The NEMSIS eOutcome section requires data to be in certain formats. For example, ED and hospital discharge dispositions must match one of the two-digit codes specified by the NEMSIS standard. Hospital diagnoses must be coded using the ICD-10-CM code set. Hospital procedures must be coded using the ICD-10-PCS code system. In actual hospital data, a variety of code systems are used; for example, procedures may be coded using CPT or SNOMED-CT instead of or in addition to ICD-10-PCS. The following guidance is recommended for handling different code systems:
+
+* If the hospital provides codes that do not meet the NEMSIS requirements, and the hospital data does not include code translations, the receiving ePCR system may implement code mappings. The system may use available terminology mapping services, known as clinical terminology servers.
+* If the ePCR system does not implement code mappings, it should at least process the codes that meet the NEMSIS requirements and include them in resubmissions.
 
 # Fitting Admission/Working/Discharge into ED/Hospital Categorizations
 
