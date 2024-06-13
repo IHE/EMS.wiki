@@ -12,6 +12,8 @@ EMS providers and hospitals are permitted to share [protected healthcare informa
 
 EMS providers that bill for their services provide a [notice of privacy practices for protected health information](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.520) to their patients. However, HIPAA does not require patient consent to share PHI for [treatment, payment, or healthcare operations](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.506). HIPAA also permits sharing data without requiring patient consent for [public health, health oversight, research, and other purposes](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.512).
 
+A key barrier in EMS interoperability is that current regulations and existing networks require participants to respond to treatment queries, but responses to health care operations queries are optional. EMS can reliably obtain patient history information during a patient encounter, because the purpose of use is treatment, and other participants must respond if they have data; but EMS is not guaranteed access to hospital outcome data after an encounter, because the purpose of use is health care operations, and other participants are not required to respond, even though the information being requested by EMS exists.
+
 # Information Blocking
 
 The [21st Century Cures Act](https://www.govinfo.gov/content/pkg/PLAW-114publ255/html/PLAW-114publ255.htm) prohibits "information blocking," which is defined as practices that are "likely to interfere with, prevent, or materially discourage access, exchange, or use of electronic health information." Information blocking includes:
