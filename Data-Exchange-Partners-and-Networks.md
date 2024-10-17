@@ -22,14 +22,14 @@ All of the examples listed here are both TEFCA QHINs and Carequality implementer
 
 [eHealth Exchange](https://ehealthexchange.org/) "began as a federal program initiative under the Office of the National Coordinator for Health IT (ONC), which helped to incubate it as part of the NwHIN [Nationwide Health Information Network] efforts. eHealth Exchange is now an independent, non-profit health information network" connecting 77% of state and regional HIEs, 75% of hospitals, and five federal agencies. "Participating organizations mutually agree to support a common set of standards and specifications that enable the establishment of a secure, trusted, and interoperable connection among all participating Exchange organizations for the standardized flow of information..." All eHealth Exchange participants sign a single [Data Use and Reciprocal Support Agreement (DURSA)](https://ehealthexchange.org/dursa/). Participants may be EMS provider agencies, state governments, software vendors, or federal agencies. eHealth Exchange maintains a published list of [participants](https://ehealthexchange.org/participants/).
 
-# Commonwell Health Alliance
+## Commonwell Health Alliance
 
 [Commonwell Health Alliance](https://www.commonwellalliance.org/) is a multi-vendor association focused on health data interoperability. Commonwell also runs a national health information network, which includes a Record Locator Service (RLS). "The RLS allows a provider organization linked to CommonWell to search the entire nationwide network in real time to gather comprehensive patient data..." Anyone may become a [Commonwell member](https://www.commonwellalliance.org/how-to-participate/membership-information/). Software vendors may become [Commonwell Service Adopters](https://www.commonwellalliance.org/how-to-participate/service-adopters/) to offer Commonwell access to their customers.
 
-# Kno2
+## Kno2
 
 [Kno2](https://kno2.com/) is a network integrator that provides a REST API to access Carequality member networks. Software vendors can contract with Kno2 to provide health information network connectivity to their customers.
 
-# Health Gorilla
+## Health Gorilla
 
 [Health Gorilla](https://healthgorilla.com/) is a network integrator that provides a REST API to access Carequality member networks. Health Gorilla aggregates longitudinal patient data and maintains a master patient index (MPI). Software vendors can contract with Health Gorilla to provide health information network connectivity to their customers.
