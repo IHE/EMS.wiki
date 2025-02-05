@@ -52,7 +52,7 @@ The good news is that documents that implement the HL7 Clinical Document Archite
 
 The [HL7 CDA R2 Emergency Medical Services Patient Care Report](https://www.hl7.org/implement/standards/product_brief.cfm?product_id=438) is a level 3 (structured data) clinical document in the HL7 Clinical Document Architecture (CDA). "This implementation guide supports the provision of emergency medical service data from provider agencies to hospital emergency departments using the CDA standard. The clinical specifications were developed by the National EMS Information System Technical Assistance Center in collaboration with thirteen professional societies and eight federal partners."
 * Status: Active
-* Latest Update: Release 3, April 2023
+* Latest Update: Release 3.0.1, January 2025
 * NEMSIS versions supported: 3.4 and 3.5
 * HL versions supported: v3, FHIR (see [CDA on FHIR](https://www.hl7.org/fhir/cda-intro.html))
 * Hospital support: Unknown. Hospitals can process a Clinical Document but may not parse the specific contents of an HL7 EMS PCR document.
