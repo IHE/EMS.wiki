@@ -13,7 +13,7 @@ When querying a national network, many CCDs will usually be available for a pati
 All C-CDA documents from ONC-certified health IT systems should be at CDA Level 3; that is, they should contain structured data that can be parsed to present only the relevant information to an EMS provider. Ambulatory care providers are less likely to use ONC-certified systems and may produce C-CDA documents at Level 1 (structured header, unstructured content) or Level 2 (structured header, unstructured content within structured sections). Some CCDs may be very large for patients with extensive medical history.
 
 * Status: Active
-* Latest Release: 3.0, May 2024
+* Latest Release: 4.0, June 2025
 * HL7 versions supported: v3, FHIR (see [CDA on FHIR](https://www.hl7.org/fhir/cda-intro.html))
 * Hospital support: Widespread via national networks and state/regional health information exchanges
 
@@ -68,9 +68,9 @@ The [IHE Paramedicine Care Summary (PCS)](https://wiki.ihe.net/index.php/Paramed
 
 ## HL7 Consolidated Clinical Document Architecture (C-CDA) Documents
 
-[HL7 Consolidated Clinical Document Architecture (C-CDA)](http://www.hl7.org/implement/standards/product_brief.cfm?product_id=492) is an agreed-upon set of twelve CDA document types that are widely supported. The documents are not EMS-specific but may be capable of supporting the transfer of EMS information to a hospital. C-CDA document types that could be utilized by EMS include [Continuity of Care Document (CCD)](https://hl7.org/cda/us/ccda/3.0.0/StructureDefinition-ContinuityofCareDocumentCCD.html), [Transfer Summary](https://hl7.org/cda/us/ccda/3.0.0/StructureDefinition-TransferSummary.html), and [Unstructured Document](https://hl7.org/cda/us/ccda/3.0.0/StructureDefinition-UnstructuredDocument.html).
+[HL7 Consolidated Clinical Document Architecture (C-CDA)](http://www.hl7.org/implement/standards/product_brief.cfm?product_id=492) is an agreed-upon set of twelve CDA document types that are widely supported. The documents are not EMS-specific but may be capable of supporting the transfer of EMS information to a hospital. C-CDA document types that could be utilized by EMS include [Continuity of Care Document (CCD)](https://hl7.org/cda/us/ccda/StructureDefinition-ContinuityofCareDocumentCCD.html), [Transfer Summary](https://hl7.org/cda/us/ccda/StructureDefinition-TransferSummary.html), and [Unstructured Document](https://hl7.org/cda/us/ccda/StructureDefinition-UnstructuredDocument.html).
 * Status: Active
-* Latest Release: 3.0, May 2024
+* Latest Release: 4.0, June 2025
 * NEMSIS versions support: N/A
 * HL7 versions supported: v3, FHIR (see [CDA on FHIR](https://www.hl7.org/fhir/cda-intro.html))
 * Hospital support: Widespread
@@ -94,9 +94,9 @@ Unlike EMS encounters, hospital encounters can vary in length from an hour to se
 
 ## HL7 Consolidated Clinical Document Architecture (C-CDA) Documents
 
-[HL7 Consolidated Clinical Document Architecture (C-CDA)](http://www.hl7.org/implement/standards/product_brief.cfm?product_id=492) is an agreed-upon set of twelve CDA document types that are widely supported. [Continuity of Care Document (CCD)](https://hl7.org/cda/us/ccda/3.0.0/StructureDefinition-ContinuityofCareDocumentCCD.html) is the type most commonly used to summarize a patient's hospital encounter. It is the standard most commonly supported via national networks. C-CDA document types that are relevant to EMS to understand a patient's hospital outcome include [Discharge Summary](https://hl7.org/cda/us/ccda/3.0.0/StructureDefinition-DischargeSummary.html), [Continuity of Care Document](https://hl7.org/cda/us/ccda/3.0.0/StructureDefinition-ContinuityofCareDocumentCCD.html), [Referral Note](https://hl7.org/cda/us/ccda/3.0.0/StructureDefinition-ReferralNote.html), and [Progress Note](https://hl7.org/cda/us/ccda/3.0.0/StructureDefinition-ProgressNote.html). Implementers should focus on the use of HL7 C-CDA CCD via national networks, rather than the use of HL7 version 2 messages (described below), which are usually only available via point-to-point connections with individual hospital medical record systems.
+[HL7 Consolidated Clinical Document Architecture (C-CDA)](http://www.hl7.org/implement/standards/product_brief.cfm?product_id=492) is an agreed-upon set of twelve CDA document types that are widely supported. [Continuity of Care Document (CCD)](https://hl7.org/cda/us/ccda/StructureDefinition-ContinuityofCareDocumentCCD.html) is the type most commonly used to summarize a patient's hospital encounter. It is the standard most commonly supported via national networks. C-CDA document types that are relevant to EMS to understand a patient's hospital outcome include [Discharge Summary](https://hl7.org/cda/us/ccda/StructureDefinition-DischargeSummary.html), [Continuity of Care Document](https://hl7.org/cda/us/ccda/StructureDefinition-ContinuityofCareDocumentCCD.html), [Referral Note](https://hl7.org/cda/us/ccda/StructureDefinition-ReferralNote.html), and [Progress Note](https://hl7.org/cda/us/ccda/StructureDefinition-ProgressNote.html). Implementers should focus on the use of HL7 C-CDA CCD via national networks, rather than the use of HL7 version 2 messages (described below), which are usually only available via point-to-point connections with individual hospital medical record systems.
 * Status: Active
-* Latest Release: 3.0, May 2024
+* Latest Release: 4.0, June 2025
 * HL7 versions supported: v3, FHIR (see [CDA on FHIR](https://www.hl7.org/fhir/cda-intro.html))
 * Hospital support: Widespread via national networks
 
